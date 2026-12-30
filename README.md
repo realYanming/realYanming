@@ -24,6 +24,19 @@ I turn ideas into functional products through design, code, and AI-powered workf
   A clean Markdown-to-WeChat rich text composer with restrained, reading-first styles.  
   [Try the live demo →](https://realyanming.github.io/plain-wechat/)
 
+## Agent Skills
+
+- [**yanming-skills**](https://github.com/realYanming/yanming-skills)  
+  A 4-stage Agent Skills monorepo for AI media workflows, de-AI Chinese writing, and cross-platform visual systems, compatible with Codex, Claude Code, Orca, Antigravity, and WorkBuddy.
+  - `yanming-hot-pick`: 5-dimension topic scoring with evergreen weighting, source typing, and multi-carrier routing.
+  - `yanming-voice-zh`: De-AI Chinese writing principles, 5-format matrix, and zero-dependency `style_guard.py`.
+  - `yanming-cover-system`: Exact 3:4 high-impact social cover system with `validate_cover.py` (PNG/JPEG/WebP + dynamic safe area).
+  - `yanming-editorial-visual-system`: Responsive article covers, inline diagrams, and 3:4 knowledge cards with `validate_visual.py`.
+
+  ```bash
+  npx skills add realYanming/yanming-skills
+  ```
+
 ## Design & Build
 
 - Product Design and UI/UX
